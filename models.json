@@ -1,0 +1,80 @@
+[
+  {
+    "path": "v3/ur-en/lexicalShortlist/0.bin",
+    "bytes": 1833159,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/ur-en/indictrans2-bt_UkKC_Ph4SVqxtSbkfmVM2g/exported/lex.50.50.uren.s2t.bin.gz"
+  },
+  {
+    "path": "v3/ur-en/model/0.bin",
+    "bytes": 16777216,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/ur-en/indictrans2-bt_UkKC_Ph4SVqxtSbkfmVM2g/exported/model.uren.intgemm.alphas.bin.gz"
+  },
+  {
+    "path": "v3/ur-en/model/1.bin",
+    "bytes": 6099231,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/ur-en/indictrans2-bt_UkKC_Ph4SVqxtSbkfmVM2g/exported/model.uren.intgemm.alphas.bin.gz"
+  },
+  {
+    "path": "v3/ur-en/vocab/0.bin",
+    "bytes": 418061,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/ur-en/indictrans2-bt_UkKC_Ph4SVqxtSbkfmVM2g/exported/vocab.uren.spm.gz"
+  },
+  {
+    "path": "v3/vi-en/lexicalShortlist/0.bin",
+    "bytes": 1887658,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/lex.50.50.vien.s2t.bin.gz"
+  },
+  {
+    "path": "v3/vi-en/model/0.bin",
+    "bytes": 12914609,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/model.vien.intgemm.alphas.bin.gz"
+  },
+  {
+    "path": "v3/vi-en/vocab/0.bin",
+    "bytes": 375643,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/vocab.vien.spm.gz"
+  },
+  {
+    "path": "v3/zh-hant-en/lexicalShortlist/0.bin",
+    "bytes": 3268812,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/lex.50.50.zh_hanten.s2t.bin.gz"
+  },
+  {
+    "path": "v3/zh-hant-en/model/0.bin",
+    "bytes": 16777216,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/model.zh_hanten.intgemm.alphas.bin.gz"
+  },
+  {
+    "path": "v3/zh-hant-en/model/1.bin",
+    "bytes": 16777216,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/model.zh_hanten.intgemm.alphas.bin.gz"
+  },
+  {
+    "path": "v3/zh-hant-en/model/2.bin",
+    "bytes": 99216,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/model.zh_hanten.intgemm.alphas.bin.gz"
+  },
+  {
+    "path": "v3/zh-hant-en/srcVocab/0.bin",
+    "bytes": 423691,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/srcvocab.zh_hanten.spm.gz"
+  },
+  {
+    "path": "v3/zh-hant-en/trgVocab/0.bin",
+    "bytes": 408143,
+    "repo": "FirefoxTranslationModels-04",
+    "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/trgvocab.zh_hanten.spm.gz"
+  }
+]
